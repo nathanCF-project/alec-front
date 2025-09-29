@@ -26,8 +26,6 @@ import HomePage from './pages/HomePage';
 import WhatWeDoPage from './pages/WhatWeDoPage';
 import ArtisticCreationPage from './pages/WhatWeDo/ArtisticCreationPage';
 import TrainingPage from './pages/WhatWeDo/TrainingPage';
-import CulturalExchangesPage from './pages/WhatWeDo/CulturalExchangesPage';
-import CultureDefensePage from './pages/WhatWeDo/CultureDefensePage';
 import HowWeThinkPage from './pages/HowWeThinkPage';
 import WhoWeArePage from './pages/WhoWeArePage';
 import WhereWeWillBePage from './pages/WhereWeWillBePage';
@@ -36,7 +34,6 @@ import NotFoundPage from './pages/NotFoundPage';
 import ProjectPage from './pages/Projects/ProjectPage'; 
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import TermsOfService from './pages/TermsOfService';
-import TranslationPage from './pages/TranslationPage';
 
 
 
@@ -120,16 +117,14 @@ function App() {
                             <Route path="/what-we-do" element={<WhatWeDoPage />} />
                             <Route path="/what-we-do/artistic-creation" element={<ArtisticCreationPage />} />
                             <Route path="/what-we-do/training" element={<TrainingPage />} />
-                            <Route path="/what-we-do/cultural-exchanges" element={<CulturalExchangesPage />} />
-                            <Route path="/what-we-do/culture-defense" element={<CultureDefensePage />} />
-                            <Route path="/how-we-think" element={<HowWeThinkPage />} />
-                            <Route path="/who-we-are" element={<WhoWeArePage />} />
+                        {/*    <Route path="/how-we-think" element={<HowWeThinkPage />} />  */}
+                         {/*   <Route path="/who-we-are" element={<WhoWeArePage />} />  */}
                             <Route path="/where-we-will-be" element={<WhereWeWillBePage />} />
-                            <Route path="/contact" element={<ContactPage />} />
+                        { /*<Route path="/contact" element={<ContactPage />} */  }
                             <Route path="/artistic-creation/:id" element={<ProjectPage />} />
                             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
                             <Route path="/terms-of-service" element={<TermsOfService />} />
-                            <Route path="/what-we-do/translation" element={<TranslationPage />} />
+                            
                            
 
 

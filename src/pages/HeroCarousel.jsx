@@ -4,9 +4,9 @@ import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 const images = [
-  { url: '/images/clarahd.png', alt: 'Descrição da Imagem 1' },
-  { url: '/images/cronosinsta.png', alt: 'Descrição da Imagem 2' },
-  { url: '/images/terceira.jpg', alt: 'Descrição da Imagem 3' },
+  { url: '/images/clarahdd.png', alt: 'Descrição da Imagem 1' },
+  { url: '/images/cronosinstaa.png', alt: 'Descrição da Imagem 2' },
+  { url: '/images/terceiraa.jpg', alt: 'Descrição da Imagem 3' },
 ];
 
 const HeroCarousel = ({ children }) => {

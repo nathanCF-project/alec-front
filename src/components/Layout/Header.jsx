@@ -10,7 +10,7 @@
 import React from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
 import { useAuth } from '../Auth/AuthContext';
-import logo from '../../assets/logo.png';
+import logo from '../../assets/ola.png';
 import { useTranslation } from 'react-i18next';
 
 
@@ -34,9 +34,6 @@ const navLinks = [
 const subLinks = [
   { name: 'Criação Artística', path: '/what-we-do/artistic-creation' },
   { name: 'Formação', path: '/what-we-do/training' },
-  { name: 'Intercâmbios Culturais', path: '/what-we-do/cultural-exchanges' },
-  { name: 'Defesa da Cultura', path: '/what-we-do/culture-defense' },
-  { name: 'Publicação e Traduções', path: 'what-we-do/translation' },
 ];
 
 const Header = () => {
@@ -49,14 +46,14 @@ const Header = () => {
     };
 
     return (
-        <nav className="bg-black text-white shadow-lg  border-gray-800 sticky top-0 z-50">
+        <nav className="bg-gray-600 text-white shadow-lg  border-gray-800 sticky top-0 z-50">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex justify-between items-center h-16">
                     {/* Logo e Nome - Visível em todas as telas */}
                     <div className="flex-shrink-0 flex items-center">
                         <Link to="/" className="flex items-center space-x-2">
                             <img src={logo} alt="Logo A Rafeira" className="h-15 w-auto" />
-                            <span className="text-xl font-bold text-rafeira-red font-amatic uppercase tracking-wider">A Rafeira</span>
+                            <span className="text-xl font-bold text-rafeira-red font-amatic uppercase tracking-wider">O Alecrim</span>
                         </Link>
                     </div>
 
@@ -73,7 +70,7 @@ const Header = () => {
                                     <span className="sr-only">Toggle navigation menu</span>
                                 </Button>
                             </SheetTrigger>
-                            <SheetContent side="right" className="bg-black text-white border-gray-800 w-full p-8 md:p-12">
+                            <SheetContent side="right" className="bg-gray text-white border-gray-800 w-full p-8 md:p-12">
                                 <SheetClose asChild>
                                     <Button
                                         variant="ghost"
@@ -88,7 +85,7 @@ const Header = () => {
                                 <div className="flex flex-col items-start h-full">
                                     <Link className="flex items-center gap-2 mb-10" to="/">
                                         <img src={logo} alt="Logo A Rafeira" height="30" className="h-12 w-auto" />
-                                        <span className="font-bold text-2xl font-amatic uppercase tracking-wider !text-rafeira-red">A Rafeira</span>
+                                        <span className="font-bold text-2xl font-amatic uppercase tracking-wider !text-rafeira-red">O Alecrim</span>
                                     </Link>
                                     
                                     <nav className="flex-1 overflow-auto">

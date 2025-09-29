@@ -53,7 +53,7 @@ function NewsletterSubscribe() {
   };
 
   return (
-    <section className="py-12 px-4 bg-red-400 text-black"> {/* Fundo escuro igual ao v0.dev */}
+    <section className="py-12 px-4 bg-green-400 text-black"> {/* Fundo escuro igual ao v0.dev */}
       <div className="max-w-4xl mx-auto text-center">
         <div className="mb-8">
           <Mail className="h-16 w-16 text-black mx-auto mb-6" /> {/* Ícone */}

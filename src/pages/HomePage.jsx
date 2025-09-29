@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import NewsletterSubscribe from '../components/Forms/NewsletterSubscribe';
-import heroImage from '/images/Hotel-Chronos3.jpg?url'; 
-import heroImage2 from '/images/clarahd.png'; 
+//import heroImage from '/images/Hotel-Chronos3.jpg?url'; 
+import heroImage2 from '/images/dinosaur.png'; 
 import HeroCarousel from './HeroCarousel'; 
 
 import { useTranslation } from 'react-i18next'; 
@@ -18,33 +18,33 @@ import { Palette, Users, Calendar, BookOpen, ArrowRight, Mail } from "lucide-rea
 
 const acoes = [
   {
-    title: 'Criação Artística',
+    title: 'acao1',
     icon: Palette,
-    description: 'Apoio a artistas no desenvolvimento de sua arte através de projetos colaborativos, espaços de estúdio e residências criativas.',
+    description: 'd1',
     link: '/what-we-do/artistic-creation',
   },
   {
-    title: 'Formação',
+    title: 'ac2',
     icon: BookOpen,
-    description: 'Programas educacionais abrangentes para nutrir talentos e compartilhar conhecimento em diversas disciplinas artísticas.',
+    description: 'd2',
     link: '/what-we-do/training',
   },
   {
-    title: 'Intercâmbios Culturais',
+    title: 'Iac3',
     icon: Users,
-    description: 'Construindo pontes entre artistas e comunidades através de programas de extensão e iniciativas colaborativas.',
+    description: 'd3',
     link: 'what-we-do/cultural-exchanges',
   },
   {
-    title: 'Defesa da Cultura',
+    title: 'ac4',
     icon: Calendar,
-    description: 'Curadoria de exposições, performances e festivais que celebram diversas expressões culturais e inovação artística.',
+    description: 'd4',
     link: '/what-we-do/culture-defense',
   },
   {
-    title: 'Publicação, edição e traduções',
+    title: 'ac5',
     icon: Mail,
-    description: 'Dramaturgia do Hotel Chronos, projeto “Arrendar” e traduções de obras selecionadas.',
+    description: 'd5',
     link: '/what-we-do/translation',
   },
   
@@ -61,16 +61,16 @@ const HomePage = () => {
       {/* Hero Section com o novo Carrossel */}
       <HeroCarousel>
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
-          <h1 className="font-amatic uppercase font-bold mb-6 leading-tight text-red-500 drop-shadow-lg">
-            <span className="block text-6xl md:text-8xl">A Rafeira</span>
-            <span className="block text-2xl md:text-4xl mt-2">Estrutura de Criação</span>
+          <h1 className="font-amatic uppercase font-bold mb-6 leading-tight text-black-500 drop-shadow-lg">
+            <span className="block text-6xl md:text-8xl">titulo</span>
+            <span className="block text-2xl md:text-4xl mt-2">subtitulo</span>
           </h1>
           <p className="text-xl md:text-2xl mb-8 text-gray-200 max-w-2xl mx-auto">
             <br />
           </p>
           <Link to="/who-we-are">
             <Button size="lg" className="bg-rafeira-red hover:bg-red-600 text-white font-semibold px-8 py-3 text-lg">
-               {t('home.heroButton')}
+               botaohero
             </Button>
           </Link>
         </div>
@@ -79,9 +79,9 @@ const HomePage = () => {
       {/* Sobre Nós Section (adaptada) */}
       <section className="py-20 px-4 bg-gray-50">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-4xl md:text-5xl font-bold mb-8 text-gray-900">{t('home.aboutTitle')}</h2>
+          <h2 className="text-4xl md:text-5xl font-bold mb-8 text-gray-900">t1</h2>
           <p className="text-lg md:text-xl text-gray-700 mb-10 leading-relaxed max-w-3xl mx-auto">
-             {t('home.aboutText')}
+             descricao
           </p>
           <Link to="/who-we-are">
             <Button
@@ -89,7 +89,7 @@ const HomePage = () => {
               size="lg"
               className="border-amber-500 text-red-600 hover:bg-amber-50 bg-transparent"
             >
-               {t('home.aboutButton')}
+               luink
               <ArrowRight className="ml-2 h-5 w-5" />
             </Button>
           </Link>
@@ -134,10 +134,10 @@ const HomePage = () => {
         <div className="max-w-6xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-4xl md:text-5xl font-bold mb-6 text-gray-900">{t('home.featuredTitle')}</h2>
-              <h3 className="text-2xl md:text-3xl font-semibold mb-4 text-red-600">{t('home.featuredCourseTitle')}</h3>
+              <h2 className="text-4xl md:text-5xl font-bold mb-6 text-gray-900">t2</h2>
+              <h3 className="text-2xl md:text-3xl font-semibold mb-4 text-green-600">subti</h3>
               <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-                                {t('home.featuredCourseDescription')}
+                                home.featuredDescriptionTranslate
               </p>
               <div className="space-y-2 mb-8">
                 <p className="text-gray-600">
@@ -149,8 +149,8 @@ const HomePage = () => {
                 {/* Removido o campo "Investment" pois não estava no conteúdo original */}
               </div>
               <a href="https://www.bol.pt/Comprar/Bilhetes/159761-rakugo_a_arte_japonesa_de_contar_historias_curso-museu_do_oriente/" target="_blank" rel="noopener noreferrer">
-                <Button size="lg" className="bg-red-500 hover:bg-red-600 text-black font-semibold">
-                   {t('home.featuredCourseButton')}
+                <Button size="lg" className="bg-green-500 hover:bg-green-600 text-black font-semibold">
+                   thome.featuredCourseButtonTranslete
                 </Button>
               </a>
             </div>

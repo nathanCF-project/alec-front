@@ -7,7 +7,7 @@ import { Label } from "../ui/label"; // Para o Label do input
 import { Textarea } from "../ui/textarea"; // Para a mensagem curta
 import { Send } from 'lucide-react'; // Ícone de envio
 
-import logo from '../../assets/logo.png'; // logo
+import logo from '../../assets/ola.png'; // logo
 
 import { useTranslation } from 'react-i18next';
 
@@ -97,7 +97,7 @@ const [formData, setFormData] = useState({
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8"> {/* Grid para as colunas */}
           {/* Logo e nome */}
           <div className="mb-6 md:mb-0">
-            <h5 className="text-2xl font-bold mb-2 text-red-400">A Rafeira</h5> {/* Usando text-amber-400 do v0.dev */}
+            <h5 className="text-2xl font-bold mb-2 text-green-400">O Alecrim</h5> {/* Usando text-amber-400 do v0.dev */}
              <img
               src={logo} // Use a variável importada
               alt="Logo da Associação A Rafeira"
@@ -184,7 +184,7 @@ const [formData, setFormData] = useState({
 
         {/* Direitos autorais no rodapé, como o v0.dev */}
         <div className="mt-8 pt-8 border-t border-gray-800 text-sm text-gray-500 text-center">
-            <p>&copy; {new Date().getFullYear()} Associação Rafeira. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} O Alecrim. All rights reserved.</p>
         </div>
       </div>
     </footer>
