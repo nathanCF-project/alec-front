@@ -138,8 +138,8 @@ const CreateNewsletter = () => {
     const response = await axios.post(
 
        // TESTES LOCAIS
-      `${import.meta.env.VITE_API_URL}/api/newsletter/create`,
-      //`${API_BASE_URL}/newsletter/create`,
+      //`${import.meta.env.VITE_API_URL}/api/newsletter/create`,
+      `${API_BASE_URL}/newsletter/create`,
 
       dataToSend,
       {

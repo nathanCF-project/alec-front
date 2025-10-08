@@ -97,40 +97,9 @@ const HomePage = () => {
       </section>
 
       {/* O que fazemos Section (mantido do novo design com suas informações) */}
-       <section className="py-20 px-4">
-      <div className="max-w-6xl mx-auto">
-        <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-gray-900">{t('home.whatWeDoTitle')}</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 justify-items-center">
-          {acoes.map((item, i) => (
-            <Link
-              key={i}
-              to={item.link}
-              className="no-underline text-gray-900 hover:text-red-600 w-full max-w-sm"
-            >
-              <Card className="text-center hover:shadow-lg transition-shadow duration-300 h-full flex flex-col justify-between">
-                <CardHeader>
-                  <div className="mx-auto w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mb-4">
-                    <item.icon className="h-8 w-8 text-red-600" />
-                  </div>
-                  <CardTitle className="text-xl font-bold">{item.title}</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <CardDescription className="text-gray-600">
-                    {item.description}
-                  </CardDescription>
-                  <p className="mt-4 text-red-600 font-semibold">
-                     {t('home.knowMore')} <ArrowRight className="inline-block ml-1 h-4 w-4" />
-                  </p>
-                </CardContent>
-              </Card>
-            </Link>
-          ))}
-        </div>
-      </div>
-    </section>
-
+ 
       {/* Em Destaque (Featured Course) Section (adaptada) */}
-      <section className="py-20 px-4 bg-gradient-to-r from-red-50 to-orange-50">
+      <section className="py-20 px-4 bg-gradient-to-r from-white-50 to-green-50">
         <div className="max-w-6xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>

@@ -23,8 +23,8 @@ function EventList({ refreshTrigger, onEditEvent }) {
         setMessage('');
         try {
              //para testes LOCAIS
-            const response = await axios.get(`${import.meta.env.VITE_API_URL}/api/events/admin`, {
-           // const response = await axios.get(`${API_BASE_URL}/events/admin`, {
+            //const response = await axios.get(`${import.meta.env.VITE_API_URL}/api/events/admin`, {
+            const response = await axios.get(`${API_BASE_URL}/events/admin`, {
                 headers: {
                     Authorization: `Bearer ${token}`
                 }
@@ -51,9 +51,9 @@ function EventList({ refreshTrigger, onEditEvent }) {
             try {
 
                 //paraTESTE LOCAL 
-                const response = await axios.delete(`${import.meta.env.VITE_API_URL}/api/events/admin/${id}`, {
+                //const response = await axios.delete(`${import.meta.env.VITE_API_URL}/api/events/admin/${id}`, {
 
-                //const response = await axios.delete(`${API_BASE_URL}/events/admin/${id}`, {
+                const response = await axios.delete(`${API_BASE_URL}/events/admin/${id}`, {
                     headers: {
                         Authorization: `Bearer ${token}`
                     }
@@ -75,8 +75,8 @@ function EventList({ refreshTrigger, onEditEvent }) {
         try {
 
                 //paraTESTE LOCAL 
-            const response = await axios.put(`${import.meta.env.VITE_API_URL}/api/events/admin/${event.id}`,
-           // const response = await axios.put(`${API_BASE_URL}/events/admin/${event.id}`,
+            //const response = await axios.put(`${import.meta.env.VITE_API_URL}/api/events/admin/${event.id}`,
+            const response = await axios.put(`${API_BASE_URL}/events/admin/${event.id}`,
                 { ...event, is_published: newPublishStatus }, // Envia o objeto completo com o novo status
                 {
                     headers: {

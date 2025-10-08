@@ -26,8 +26,8 @@ function NewsletterSubscribe() {
       // Para produção, isso precisará ser alterado para o URL do seu servidor real.
 
       //PARA TESTES LOCAIS!!!
-      const response = await fetch('http://localhost:3001/api/newsletter/subscribe', {
-      //const response = await fetch(`${API_BASE_URL}/newsletter/subscribe`, {
+      //const response = await fetch('http://localhost:3001/api/newsletter/subscribe', {
+      const response = await fetch(`${API_BASE_URL}/newsletter/subscribe`, {
 
         method: 'POST',
         headers: {

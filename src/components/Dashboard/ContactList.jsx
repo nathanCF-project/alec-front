@@ -70,8 +70,8 @@ function ContactList({ refreshTrigger,onEditContact }) {
       }
    
       //PARA TESTES LOCAIS!!!!
-      const url = `http://localhost:3001/api/newsletter/contacts?${queryParams.toString()}`;
-      //const url = `${API_BASE_URL}/newsletter/contacts?${queryParams.toString()}`;
+      //const url = `http://localhost:3001/api/newsletter/contacts?${queryParams.toString()}`;
+      const url = `${API_BASE_URL}/newsletter/contacts?${queryParams.toString()}`;
 
       // --- FIM DA CONSTRUÇÃO DA URL ---
 
@@ -148,8 +148,8 @@ function ContactList({ refreshTrigger,onEditContact }) {
     try {
 
       //para TESTES LOCAIS !!
-      const response = await fetch(`http://localhost:3001/api/newsletter/contacts/${contactId}`, {
-      //const response = await fetch(`${API_BASE_URL}/newsletter/contacts/${contactId}`, {
+      //const response = await fetch(`http://localhost:3001/api/newsletter/contacts/${contactId}`, {
+      const response = await fetch(`${API_BASE_URL}/newsletter/contacts/${contactId}`, {
 
         method: 'DELETE',
         headers: {

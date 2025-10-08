@@ -19,8 +19,8 @@ function AdminRegister() {
     try {
 
          //PARA testes LOCAIS
-         const response = await fetch('http://localhost:3001/api/auth/register', { //  rota de registro
-      //const response = await fetch(`${API_BASE_URL}/auth/register`, { //  rota de registro
+         //const response = await fetch('http://localhost:3001/api/auth/register', { //  rota de registro
+      const response = await fetch(`${API_BASE_URL}/auth/register`, { //  rota de registro
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

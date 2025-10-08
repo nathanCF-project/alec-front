@@ -69,8 +69,8 @@ function PublicEventList() {
                 }
 
                 //REQUISICAO PARA TESTE LOCAL ABAIXO (import.metaVITEAPI)
-                const url = `${import.meta.env.VITE_API_URL}/api/events?${queryParams.toString()}`; // Endpoint público para eventos
-                //const url = `${API_BASE_URL}/events?${queryParams.toString()}`; // Endpoint público para eventos
+                //const url = `${import.meta.env.VITE_API_URL}/api/events?${queryParams.toString()}`; // Endpoint público para eventos
+                const url = `${API_BASE_URL}/events?${queryParams.toString()}`; // Endpoint público para eventos
                 // --- FIM DA CONSTRUÇÃO DA URL ---
 
                 try {

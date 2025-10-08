@@ -91,15 +91,15 @@ function EventForm({ onFormSubmit, initialData = {}, onCancel }) {
                 // Atualizar evento existente
 
                 //para teste LOCAL
-                response = await axios.put(`${import.meta.env.VITE_API_URL}/api/events/admin/${formData.id}`, eventDataToSend, config);
-                //response = await axios.put(`${API_BASE_URL}/events/admin/${formData.id}`, eventDataToSend, config);
+                //response = await axios.put(`${import.meta.env.VITE_API_URL}/api/events/admin/${formData.id}`, eventDataToSend, config);
+                response = await axios.put(`${API_BASE_URL}/events/admin/${formData.id}`, eventDataToSend, config);
 
             } else {
                 // Criar novo evento
 
                 //para testes Locais
-                response = await axios.post(`${import.meta.env.VITE_API_URL}/api/events/admin`, eventDataToSend, config);
-                //response = await axios.post(`${API_BASE_URL}/events/admin`, eventDataToSend, config);
+                //response = await axios.post(`${import.meta.env.VITE_API_URL}/api/events/admin`, eventDataToSend, config);
+                response = await axios.post(`${API_BASE_URL}/events/admin`, eventDataToSend, config);
             }
             setMessage(response.data.message);
             onFormSubmit(); // Notifica o pai para atualizar a lista

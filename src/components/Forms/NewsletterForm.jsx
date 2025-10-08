@@ -60,8 +60,8 @@ const NewsletterForm = () => {
         if (id) {
 
             //TESTES LOCAIS
-            axios.get(`${import.meta.env.VITE_API_URL}/api/newsletter/admin/${id}`, {
-            //axios.get(`${API_BASE_URL}/newsletter/admin/${id}`, {
+            //axios.get(`${import.meta.env.VITE_API_URL}/api/newsletter/admin/${id}`, {
+            axios.get(`${API_BASE_URL}/newsletter/admin/${id}`, {
     
                 headers: { Authorization: `Bearer ${token}` }
             })
@@ -127,8 +127,8 @@ const NewsletterForm = () => {
             if (id) { // Modo de edição (PUT)
 
                 //TESTES LOCAIS
-                res = await axios.put(`${import.meta.env.VITE_API_URL}/api/newsletter/${id}`, requestBody, {
-                 //res = await axios.put(`${API_BASE_URL}/newsletter/${id}`, requestBody, {   
+                //res = await axios.put(`${import.meta.env.VITE_API_URL}/api/newsletter/${id}`, requestBody, {
+                 res = await axios.put(`${API_BASE_URL}/newsletter/${id}`, requestBody, {   
                     headers: { Authorization: `Bearer ${token}` }
                 });
                 setMessage('Newsletter atualizada com sucesso!');
@@ -137,8 +137,8 @@ const NewsletterForm = () => {
                 requestBody.created_by = user.id; 
 
                 //PARA TESTES LOCAIS
-                res = await axios.post(`${import.meta.env.VITE_API_URL}/api/newsletter/create`, requestBody, {
-                //res = await axios.post(`${API_BASE_URL}/newsletter/create`, requestBody, {
+                //res = await axios.post(`${import.meta.env.VITE_API_URL}/api/newsletter/create`, requestBody, {
+                res = await axios.post(`${API_BASE_URL}/newsletter/create`, requestBody, {
                     headers: { Authorization: `Bearer ${token}` }
                 });
                 setMessage('Newsletter criada com sucesso!');

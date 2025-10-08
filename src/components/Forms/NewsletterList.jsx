@@ -60,8 +60,8 @@ const NewsletterList = () => {
         try {
 
             //PARA TESTES LOCAIS
-           const response = await axios.get(`${import.meta.env.VITE_API_URL}/api/newsletter/admin`, {
-            // const response = await axios.get(`${API_BASE_URL}/newsletter/admin`, {
+           //const response = await axios.get(`${import.meta.env.VITE_API_URL}/api/newsletter/admin`, {
+             const response = await axios.get(`${API_BASE_URL}/newsletter/admin`, {
 
                 headers: {
                     Authorization: `Bearer ${token}`
@@ -89,8 +89,8 @@ const NewsletterList = () => {
             try {
                 
                 //PARA TESTES LOCAIS
-                const response = await axios.post(`${import.meta.env.VITE_API_URL}/api/newsletter/send/${id}`, {}, {
-                //const response = await axios.post(`${API_BASE_URL}/newsletter/send/${id}`, {}, {
+                //const response = await axios.post(`${import.meta.env.VITE_API_URL}/api/newsletter/send/${id}`, {}, {
+                const response = await axios.post(`${API_BASE_URL}/newsletter/send/${id}`, {}, {
                     headers: {
                         Authorization: `Bearer ${token}`
                     }
@@ -111,8 +111,8 @@ const NewsletterList = () => {
             try {
 
                 //PARA TESTES LOCAIS
-                const response = await axios.delete(`${import.meta.env.VITE_API_URL}/api/newsletter/admin/${id}`, {
-               // const response = await axios.delete(`${API_BASE_URL}/newsletter/admin/${id}`, {
+                //const response = await axios.delete(`${import.meta.env.VITE_API_URL}/api/newsletter/admin/${id}`, {
+                const response = await axios.delete(`${API_BASE_URL}/newsletter/admin/${id}`, {
                     headers: {
                         Authorization: `Bearer ${token}`
                     }
@@ -169,8 +169,8 @@ const NewsletterList = () => {
 
         try {
            //PARA TESTES LOCAIS
-          const response = await axios.post(`${import.meta.env.VITE_API_URL}/api/newsletter/admin/schedule/${selectedNewsletterId}`, payload, {
-           // const response = await axios.post(`${API_BASE_URL}/newsletter/admin/schedule/${selectedNewsletterId}`, payload, {
+          //const response = await axios.post(`${import.meta.env.VITE_API_URL}/api/newsletter/admin/schedule/${selectedNewsletterId}`, payload, {
+            const response = await axios.post(`${API_BASE_URL}/newsletter/admin/schedule/${selectedNewsletterId}`, payload, {
                 headers: {
                     Authorization: `Bearer ${token}`,
                     'Content-Type': 'application/json'
@@ -192,8 +192,8 @@ const NewsletterList = () => {
             try {
 
                 //PARA TESTES LOCAIS
-                const response = await axios.delete(`${import.meta.env.VITE_API_URL}/api/newsletter/admin/schedule/${id}`, {
-                //const response = await axios.delete(`${API_BASE_URL}/newsletter/admin/schedule/${id}`, {
+                //const response = await axios.delete(`${import.meta.env.VITE_API_URL}/api/newsletter/admin/schedule/${id}`, {
+                const response = await axios.delete(`${API_BASE_URL}/newsletter/admin/schedule/${id}`, {
     
                     headers: {
                         Authorization: `Bearer ${token}`

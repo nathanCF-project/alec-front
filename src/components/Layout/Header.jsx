@@ -27,13 +27,13 @@ const navLinks = [
     { name: 'O que fazemos?', path: '/' }, // Link principal para o dropdown
     { name: 'Como pensamos', path: '/how-we-think' },
     { name: 'Quem somos', path: '/who-we-are' },
-    { name: 'Onde vamos estar?', path: '/where-we-will-be' },
+    //{ name: 'Onde vamos estar?', path: '/where-we-will-be' },
     { name: 'Contactos', path: '/contact' },
 ];
 
 const subLinks = [
-  { name: 'Criação Artística', path: '/what-we-do/artistic-creation' },
-  { name: 'Formação', path: '/what-we-do/training' },
+  /*{ name: 'Criação Artística', path: '/what-we-do/artistic-creation' },
+  { name: 'Formação', path: '/what-we-do/training' }, */
 ];
 
 const Header = () => {
